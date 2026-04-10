@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Benzyna i jej cena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="kontener">
+    <h1>Cena benzyny na przestrzeni lat i kalkulator kosztow podrozy</h1>
+
+    <div class="box">
+        <h2>Rok</h2>
+
+        <label>Rok: <span id="rok">2026</span></label>
+        <input type="range" id="suwak" min="2000" max="2026" value="2026">
+
+        <div id="wynik1"></div>
+    </div>
+
+    <div class="box">
+        <h2>Kalkulator</h2>
+
+        <form id="form">
+            <p>Dystans</p>
+            <input type="number" id="dystans" value="100">
+
+            <p>Spalanie</p>
+            <input type="number" id="spalanie" value="7">
+
+            <button>Oblicz</button>
+        </form>
+
+        <div id="wynik2"></div>
+    </div>
+
+    <p>Ostatnio: <span id="czas">brak</span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
